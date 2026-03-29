@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Data — never commit raw CSVs
+data/datasets/
+data/processed/
+
+# Model checkpoints — too large for GitHub
+checkpoints/
+*.pt
+*.pkl
+
+# Experiment outputs — regenerate locally
+experiments/figures/
+checkpoints/*.json
+
+# Environment
+.env
+*.env
+venv/
+.venv/
+.cph/
+
+# Jupyter
+.ipynb_checkpoints/
+
+#Logs
+*.log
+
+# OS
+.DS_Store
+

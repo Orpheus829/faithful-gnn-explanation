@@ -1,0 +1,16 @@
+# faithful-gnn-explanations
+# Install order matters for PyG on Colab — see README
+
+torch>=2.1.0
+torch-geometric>=2.4.0
+torch-scatter
+torch-sparse
+
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+openai>=1.0.0          # or use anthropic SDK — swap in verbalization/llm_verbalizer.py
+tqdm
+matplotlib
+seaborn
